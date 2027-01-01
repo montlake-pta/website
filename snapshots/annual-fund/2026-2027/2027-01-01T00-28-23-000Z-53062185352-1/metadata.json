@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "slug": "annual-fund",
+  "title": "Fall Fundraiser",
+  "schoolYear": "2026–2027",
+  "campaignStatus": "active",
+  "source": "cms",
+  "sourceUrl": "https://montlake-pta.github.io/website/annual-fund/",
+  "fingerprint": "b155bc81995948f056bef58b8a6c5888d5e6ab08c85c398c00e96aefd9f97f07",
+  "sourceHtmlSha256": "9bb5ad22da2ec8f71f04151ede44258edd4e3b4741af242ead242608f2397121",
+  "sourceCommit": "dec674fe73da6389b015d2d808d9e0990a5def8d",
+  "sourceRunId": "53062185352",
+  "sourceRunAttempt": 1,
+  "runUrl": "https://github.com/montlake-pta/website/actions/runs/53062185352",
+  "preparedAt": "2027-01-01T00:28:01.725Z",
+  "deployedAt": "2027-01-01T00:28:23.000Z",
+  "capturedAt": "2027-01-01T00:29:16.916Z",
+  "capture": {
+    "browser": "153.0.8010.12",
+    "viewports": {
+      "desktop": [
+        1440,
+        1000
+      ],
+      "mobile": [
+        390,
+        1000
+      ]
+    },
+    "pdf": "A4 / screen media"
+  },
+  "files": [
+    {
+      "path": "assets/1e4cea71d75ec427581d6259fc07148a2e60d60d16cabf4b4f5360487b3f9dc3.woff2",
+      "sha256": "1e4cea71d75ec427581d6259fc07148a2e60d60d16cabf4b4f5360487b3f9dc3",
+      "bytes": 34024
+    },
+    {
+      "path": "assets/33b49c485e21a38bbfe68de764cc5b329b82c74e6ae4dc0cd9ace5b349da25fe.woff2",
+      "sha256": "33b49c485e21a38bbfe68de764cc5b329b82c74e6ae4dc0cd9ace5b349da25fe",
+      "bytes": 85780
+    },
+    {
+      "path": "assets/95ef7b07597103e9e8ba1cda33cd6e59eea2050651bd151406ac82faded8929f.css",
+      "sha256": "95ef7b07597103e9e8ba1cda33cd6e59eea2050651bd151406ac82faded8929f",
+      "bytes": 26845
+    },
+    {
+      "path": "assets/b031852c13763345bf8048335d24651e8c75826fe52482c1fa3e91ab996f653c.png",
+      "sha256": "b031852c13763345bf8048335d24651e8c75826fe52482c1fa3e91ab996f653c",
+      "bytes": 71011
+    },
+    {
+      "path": "index.html",
+      "sha256": "56cfcee602389d9cf4067ff0aee1d26f5e7b892e43ef7ea88ef51d979b269c02",
+      "bytes": 9390
+    },
+    {
+      "path": "page.json",
+      "sha256": "377f2e7597e56ee927e57eb19b409366f37a4767701a600eaef749c9cdac29ed",
+      "bytes": 6700
+    },
+    {
+      "path": "desktop.png",
+      "sha256": "bc025159497aff7feb56bb283dc8a4d19dcc62be80c21fba125b3797f034d45e",
+      "bytes": 334115
+    },
+    {
+      "path": "mobile.png",
+      "sha256": "2e8a6ae86baba65641f7c2bd611eae9ca3e5e1d532b8f561bb20252b5cd1a10a",
+      "bytes": 280686
+    },
+    {
+      "path": "page.pdf",
+      "sha256": "4cc7308d0f80f7ff643bfc297b34f96c87eaa36609f94676e1b51a7ee40a848a",
+      "bytes": 250670
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "slug": "spring-auction",
+  "title": "Spring Auction",
+  "schoolYear": "2025–2026",
+  "campaignStatus": "closed",
+  "source": "cms",
+  "sourceUrl": "https://montlake-pta.github.io/website/spring-auction/",
+  "fingerprint": "4dc2af9cab35d24eb573ab079d62c0322c2a726cb5f281c723cb810974ace558",
+  "sourceHtmlSha256": "84e8d871e24428032a88564841fd3c76a1a3b0166b28ae1b865b81c15ce4062f",
+  "sourceCommit": "dec674fe73da6389b015d2d808d9e0990a5def8d",
+  "sourceRunId": "53062185352",
+  "sourceRunAttempt": 1,
+  "runUrl": "https://github.com/montlake-pta/website/actions/runs/53062185352",
+  "preparedAt": "2027-01-01T00:28:01.725Z",
+  "deployedAt": "2027-01-01T00:28:23.000Z",
+  "capturedAt": "2027-01-01T00:29:16.916Z",
+  "capture": {
+    "browser": "153.0.8010.12",
+    "viewports": {
+      "desktop": [
+        1440,
+        1000
+      ],
+      "mobile": [
+        390,
+        1000
+      ]
+    },
+    "pdf": "A4 / screen media"
+  },
+  "files": [
+    {
+      "path": "assets/1e4cea71d75ec427581d6259fc07148a2e60d60d16cabf4b4f5360487b3f9dc3.woff2",
+      "sha256": "1e4cea71d75ec427581d6259fc07148a2e60d60d16cabf4b4f5360487b3f9dc3",
+      "bytes": 34024
+    },
+    {
+      "path": "assets/33b49c485e21a38bbfe68de764cc5b329b82c74e6ae4dc0cd9ace5b349da25fe.woff2",
+      "sha256": "33b49c485e21a38bbfe68de764cc5b329b82c74e6ae4dc0cd9ace5b349da25fe",
+      "bytes": 85780
+    },
+    {
+      "path": "assets/95ef7b07597103e9e8ba1cda33cd6e59eea2050651bd151406ac82faded8929f.css",
+      "sha256": "95ef7b07597103e9e8ba1cda33cd6e59eea2050651bd151406ac82faded8929f",
+      "bytes": 26845
+    },
+    {
+      "path": "assets/b031852c13763345bf8048335d24651e8c75826fe52482c1fa3e91ab996f653c.png",
+      "sha256": "b031852c13763345bf8048335d24651e8c75826fe52482c1fa3e91ab996f653c",
+      "bytes": 71011
+    },
+    {
+      "path": "index.html",
+      "sha256": "30a24f0af13cd63f20416d835787d7bd3b6390e362d4384631b986279c486e8c",
+      "bytes": 7785
+    },
+    {
+      "path": "page.json",
+      "sha256": "b3704129312e48367e291d50a5d4342582fbbe9335f0f0e9625c592b259be86d",
+      "bytes": 4728
+    },
+    {
+      "path": "desktop.png",
+      "sha256": "6ecf040bdfae37f10e0011f1bc0a2261879da71d837147a8fc7dcc99f8350d5d",
+      "bytes": 253031
+    },
+    {
+      "path": "mobile.png",
+      "sha256": "6c6986e266df27783d070513b5420a0d438bc4df328479a1cec6b1d5ac0ccabd",
+      "bytes": 213985
+    },
+    {
+      "path": "page.pdf",
+      "sha256": "1479cb0e1bc5484c714ca9d5fb1fd41699a5a4c835ffffec4552ac0602e41c4f",
+      "bytes": 242171
+    }
+  ]
+}
